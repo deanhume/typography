@@ -94,12 +94,11 @@ A curated collection of awesome web typography articles.
 - [Font Combinations](https://www.canva.com/font-combinations/)
 - [Google web fonts in action](http://femmebot.github.io/google-type/)
 - [Beautiful Web Type](https://beautifulwebtype.com/)
-- [Google Font Combinations](https://briangardner.com/google-font-combinations/)
-- [Top 5 Google Fonts](http://techdissected.com/web-and-computing/design/top-5-google-font-combinations/)
 - [100 Days of Fonts](http://100daysoffonts.com/)
 - [Sessions with Typography](http://www.sessions-with-typography.com)
 - [Google Web Font inspiration in HTML & CSS](http://tobiasahlin.com/typesource/)
 - [Google Font Pairing Tool](http://www.ourownthing.co.uk/fontpairing/)
+- [Headline font vs body font: x-height and letter spacing](https://www.hassandev.me/blog/youtube/choosing-bw-headline-fonts-and-body-fonts-_eF6Dmy3MXI)
 
 ## Talks
 - [Web Fonts are Rocket Science](https://www.filamentgroup.com/lab/rocket-science.html)
