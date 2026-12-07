@@ -80,6 +80,7 @@ A curated collection of awesome web typography articles.
 - [MixFont A Modern Font Generator](https://www.mixfont.com/)
 - [How to use custom fonts in emails](https://github.com/forwardemail/custom-fonts-in-emails)
 - [A1 Fonts - The 570+ typefaces used on hand-picked live websites, most used first, with the real sites that use each font.](https://www.a1.gallery/fonts)
+- [no-rewrap - Animate a heading's variable-font width and weight without its line breaks changing mid-animation; no dependencies.](https://github.com/usmankhairdin/no-rewrap)
 
 ## Books
 - [On Web Typography](https://abookapart.com/products/on-web-typography)
