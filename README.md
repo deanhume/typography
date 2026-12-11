@@ -77,6 +77,7 @@ A curated collection of awesome web typography articles.
 - [Font Face Observer is a fast and simple web font loader](https://fontfaceobserver.com/)
 - [MixFont A Modern Font Generator](https://www.mixfont.com/)
 - [How to use custom fonts in emails](https://github.com/forwardemail/custom-fonts-in-emails)
+- [Simple But How – Free Font Alternatives - Ad-free visual comparator matching 112 commercial typefaces to open-licence alternatives with cap-height-normalized glyph specimens and live testers.](https://www.simplebuthow.com/font-alternatives/)
 
 ## Books
 - [On Web Typography](https://abookapart.com/products/on-web-typography)
